@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://orcid.org/0009-0000-5729-7640">Md Serajun Nabi</a><br>
-  School of Digital Health, KPJ Healthcare University, Malaysia
+  AI for Digital Pathology Lab, Faculty of AI and Engineering, Multimedia University, Malaysia
 </p>
 
 <p align="center">
