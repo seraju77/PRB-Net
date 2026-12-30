@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "PRB-Net: Patient-Referenced Morphology and Beat-Timing Supervision for Verifying Ventricular Tachycardia Alarms in Intensive Care"
+type: software
+authors:
+  - family-names: Nabi
+    given-names: Md Serajun
+    orcid: "https://orcid.org/0009-0000-5729-7640"
+    affiliation: "School of Digital Health, KPJ Healthcare University, Nilai, Malaysia"
+version: 1.0.0
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/seraju77/PRB-Net"
